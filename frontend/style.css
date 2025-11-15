@@ -1,0 +1,239 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+header {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.1em;
+  opacity: 0.9;
+}
+
+main {
+  padding: 30px;
+}
+
+.formulario,
+.registros {
+  margin-bottom: 40px;
+}
+
+h2 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 1.5em;
+}
+
+.campo {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #555;
+}
+
+input[type="date"],
+input[type="range"],
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+input[type="date"]:focus,
+input[type="range"]:focus,
+textarea:focus {
+  outline: none;
+  border-color: #4facfe;
+}
+
+.botoes-humor {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn-humor {
+  font-size: 2em;
+  padding: 15px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-humor:hover {
+  transform: scale(1.1);
+  border-color: #4facfe;
+}
+
+.btn-humor.selecionado {
+  border-color: #4facfe;
+  background: #e3f2fd;
+  box-shadow: 0 0 10px rgba(79, 172, 254, 0.3);
+}
+
+#valor-intensidade {
+  display: inline-block;
+  margin-left: 10px;
+  font-weight: bold;
+  color: #4facfe;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+button[type="submit"] {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+button[type="submit"]:hover {
+  transform: translateY(-2px);
+}
+
+.registro {
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-left: 4px solid;
+}
+
+.registro.muito-feliz {
+  border-left-color: #4caf50;
+}
+.registro.feliz {
+  border-left-color: #8bc34a;
+}
+.registro.neutro {
+  border-left-color: #ffc107;
+}
+.registro.triste {
+  border-left-color: #ff9800;
+}
+.registro.muito-triste {
+  border-left-color: #f44336;
+}
+
+.registro-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.registro-data {
+  font-weight: 600;
+  color: #333;
+}
+
+.registro-humor {
+  font-size: 2em;
+}
+
+.registro-intensidade {
+  background: #e3f2fd;
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-size: 0.9em;
+  font-weight: 600;
+}
+
+.registro-descricao {
+  color: #666;
+  line-height: 1.5;
+}
+
+.registro-actions {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.btn-editar,
+.btn-excluir {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-editar {
+  background: #2196f3;
+  color: white;
+}
+
+.btn-excluir {
+  background: #f44336;
+  color: white;
+}
+
+.estatisticas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.estatistica {
+  text-align: center;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+}
+
+.estatistica-valor {
+  font-size: 2em;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.estatistica-label {
+  color: #666;
+}

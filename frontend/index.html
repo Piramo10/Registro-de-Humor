@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registro de Humor</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>😊 Registro de Humor</h1>
+        <p>Acompanhe seu bem-estar emocional</p>
+      </header>
+
+      <main>
+        <section class="formulario">
+          <h2>Registrar Humor</h2>
+          <form id="form-humor">
+            <div class="campo">
+              <label>Data:</label>
+              <input type="date" id="data" required />
+            </div>
+
+            <div class="campo">
+              <label>Como você está se sentindo?</label>
+              <div class="botoes-humor">
+                <button
+                  type="button"
+                  class="btn-humor"
+                  data-humor="muito-feliz"
+                >
+                  😄
+                </button>
+                <button
+                  type="button"
+                  class="btn-humor"
+                  data-humor="feliz"
+                  title="Feliz"
+                >
+                  🙂
+                </button>
+                <button
+                  type="button"
+                  class="btn-humor"
+                  data-humor="neutro"
+                  title="Neutro"
+                >
+                  😐
+                </button>
+                <button
+                  type="button"
+                  class="btn-humor"
+                  data-humor="triste"
+                  title="Triste"
+                >
+                  🙁
+                </button>
+                <button
+                  type="button"
+                  class="btn-humor"
+                  data-humor="muito-triste"
+                  title="Muito Triste"
+                >
+                  😞
+                </button>
+              </div>
+              <input type="hidden" id="humor" required />
+            </div>
+            <div class="campo">
+              <label for="intensidade">Intensidade (1-10):</label>
+              <input type="range" id="intensidade" min="1" max="10" value="5" />
+              <span id="valor-intensidade">5</span>
+            </div>
+
+            <div class="campo">
+              <label for="descricao">Descrição (opcional):</label>
+              <textarea
+                id="descricao"
+                placeholder="o que aconteceu hoje"
+              ></textarea>
+            </div>
+
+            <button type="submit">Regitrar Humor</button>
+          </form>
+        </section>
+        <section class="registros">
+          <h2>Registros Recentes de humor</h2>
+          <div id="lista-registros"></div>
+        </section>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
